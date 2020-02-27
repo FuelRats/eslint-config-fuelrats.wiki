@@ -4,7 +4,7 @@ Here you will find a breakdown of every rule defined by our config packages.
 
 Below you will find links to pages of rules split up by rule category and plugin.
 
-## @fuelrats/eslint-config
+## [@fuelrats/eslint-config][]
 * [Possible Errors](#WIP) - ⚠ WIP
 * [Best Practices](#WIP) - ⚠ WIP
 * [Variables](#WIP) - ⚠ WIP
@@ -14,8 +14,14 @@ Below you will find links to pages of rules split up by rule category and plugin
 * [Plugin: Import](#WIP) - ⚠ WIP
 * [Plugin: JSDoc](#WIP) - ⚠ WIP
 
-## @fuelrats/eslint-config-react
+## [@fuelrats/eslint-config-react][]
 * [Plugin: React (Core)](#WIP) - ⚠ WIP
 * [Plugin: React (JSX)](#WIP) - ⚠ WIP
 * [Plugin: React Hooks](#WIP) - ⚠ WIP
 * [Plugin: JSX-a11y](#WIP) - ⚠ WIP
+
+
+
+
+[@fuelrats/eslint-config]: https://github.com/FuelRats/eslint-config-fuelrats/tree/master/packages/eslint-config
+[@fuelrats/eslint-config-react]: https://github.com/FuelRats/eslint-config-fuelrats/tree/master/packages/eslint-config-react
