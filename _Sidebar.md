@@ -1,5 +1,5 @@
 #### [Home](https://github.com/FuelRats/eslint-config-fuelrats/wiki)
-#### [@fuelrats/eslint-config](https://github.com/FuelRats/eslint-config-fuelrats/tree/master/packages/eslint-config)
+#### [eslint-config](https://github.com/FuelRats/eslint-config-fuelrats/tree/master/packages/eslint-config)
 * [Possible Errors](https://github.com/FuelRats/eslint-config-fuelrats/wiki/ESLint:-Possible-Errors)
 * [Best Practices](https://github.com/FuelRats/eslint-config-fuelrats/wiki/ESLint:-Best-Practices)
 * [Variables](https://github.com/FuelRats/eslint-config-fuelrats/wiki/ESLint:-Variables)
@@ -9,7 +9,7 @@
 * [Plugin: Import](https://github.com/FuelRats/eslint-config-fuelrats/wiki/Plugin:-Import)
 * [Plugin: JSDoc](https://github.com/FuelRats/eslint-config-fuelrats/wiki/Plugin:-JSDoc)
 
-#### [@fuelrats/eslint-config-react](https://github.com/FuelRats/eslint-config-fuelrats/tree/master/packages/eslint-config-react)
+#### [eslint-config-react](https://github.com/FuelRats/eslint-config-fuelrats/tree/master/packages/eslint-config-react)
 * [Plugin: React (Core)](https://github.com/FuelRats/eslint-config-fuelrats/wiki/Plugin:-React-Core)
 * [Plugin: React (JSX)](https://github.com/FuelRats/eslint-config-fuelrats/wiki/Plugin:-React-JSX)
 * [Plugin: React Hooks](https://github.com/FuelRats/eslint-config-fuelrats/wiki/Plugin:-React-Hooks)
